@@ -560,7 +560,8 @@ export const RULES =
                     allowBlockStart:            true,
                     allowObjectStart:           true,
                     applyDefaultIgnorePatterns: false,
-                    ignorePattern:              '^\\s*(?:c8\\s+ignore|eslint)(?!\\S)',
+                    ignorePattern:
+                    '^\\s*(?:c8\\s+ignore|eslint-(?:disable|enable))(?!\\S)',
                 },
             ],
             [
@@ -670,6 +671,7 @@ export const RULES =
         'no-unsupported-features/es-syntax':        'off',
         'no-unsupported-features/node-builtins':    'off',
         'process-exit-as-throw':                    'error',
+        'require-child-process-timeout':            'off',
 
         ////////////////////////////////////////////////
         // Suggestion

@@ -15,7 +15,7 @@
     "update-dist": "node dev/update-dist.js"
   },
   "dependencies": {
-    "semver": "^7.8.5"
+    "semver": "^7.8.6"
   },
   "devDependencies": {
     "@origin-1/eslint-config": "file:dist",
@@ -38,7 +38,7 @@
     "@typescript-eslint/eslint-plugin": "^8.73",
     "@typescript-eslint/parser": "^8.73",
     "eslint": "^10.0",
-    "eslint-plugin-n": "^18.3.0"
+    "eslint-plugin-n": "^18.6.0"
   },
   "engines": {
     "node": "^20.19.0 || ^22.13.0 || >=24"
