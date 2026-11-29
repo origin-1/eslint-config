@@ -37,6 +37,9 @@ export type VersionedList
 export const UNIQUE = Symbol('Unique built-in rules');
 export const HYBRID = Symbol('Hybrid rules');
 
+const LINES_AROUND_COMMENT_IGNORE_PATTERN =
+'^\\s*(?:c8\\s+ignore|eslint-(?:disable|enable))(?!\\S)';
+
 function beforeJSOrElse
 (
     version:        JSVersion,
@@ -560,8 +563,7 @@ export const RULES =
                     allowBlockStart:            true,
                     allowObjectStart:           true,
                     applyDefaultIgnorePatterns: false,
-                    ignorePattern:
-                    '^\\s*(?:c8\\s+ignore|eslint-(?:disable|enable))(?!\\S)',
+                    ignorePattern:              LINES_AROUND_COMMENT_IGNORE_PATTERN,
                 },
             ],
             [
@@ -574,7 +576,7 @@ export const RULES =
                     allowObjectStart:           true,
                     allowTypeStart:             true,
                     applyDefaultIgnorePatterns: false,
-                    ignorePattern:              '^\\s*(?:c8\\s+ignore|eslint)(?!\\S)',
+                    ignorePattern:              LINES_AROUND_COMMENT_IGNORE_PATTERN,
                 },
             ],
         ),
